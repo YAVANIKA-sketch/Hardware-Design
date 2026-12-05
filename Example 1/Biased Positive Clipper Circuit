@@ -43,3 +43,11 @@ In space systems and satellite avionics, clipper circuits are deployed in:
   $$V_{\text{clip}} = V_{\text{bias}} - V_D$$
 * **Simulation Result:** With $V_{\text{bias}} = 3.0\text{V}$ and $V_D \approx 0.5\text{V}$, the output clips cleanly at $\approx 2.5\text{V}$.
 * **Space System Application:** Over-voltage clamping and transient spike protection for sensitive analog-to-digital converter (ADC) inputs on flight computers.
+
+
+### Circuit Schematic
+![Biased Positive Clipper Circuit](../Schematics%20assests/biased%20positive%20clipper%20circuit.png)
+
+### Simulation Waveform
+![Simulation Waveform](../Schematics%20assests/sim%20-biased%20positive%20clipper%20ckt.png)
+
