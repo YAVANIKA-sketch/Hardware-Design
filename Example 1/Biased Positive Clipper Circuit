@@ -45,9 +45,4 @@ In space systems and satellite avionics, clipper circuits are deployed in:
 * **Space System Application:** Over-voltage clamping and transient spike protection for sensitive analog-to-digital converter (ADC) inputs on flight computers.
 
 
-### Circuit Schematic
-![Biased Positive Clipper Circuit](../Schematics%20assests/biased%20positive%20clipper%20circuit.png)
-
-### Simulation Waveform
-![Simulation Waveform](../Schematics%20assests/sim%20-biased%20positive%20clipper%20ckt.png)
 
